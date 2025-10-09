@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suppressions xmlns="https://jeremylong.github.io/DependencyCheck/dependency-suppression.1.3.xsd">
+    <!-- This is a basic suppression file to allow the dependency check to run without errors -->
+    <!-- Add specific suppressions as needed -->
+    
+    <!-- Example of how to suppress a specific CVE for a specific dependency:
+    <suppress>
+        <notes>Suppressing CVE-XXXX-YYYY for package-name as it's a false positive</notes>
+        <cve>CVE-XXXX-YYYY</cve>
+        <packageUrl regex="true">^pkg:maven/group\.id/package\.name@.*$</packageUrl>
+    </suppress>
+    -->
+</suppressions>
