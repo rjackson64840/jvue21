@@ -1,0 +1,35 @@
+# Server configuration
+server:
+  applicationConnectors:
+    - type: http
+      port: 8083
+  adminConnectors:
+    - type: http
+      port: 8084
+
+# Database configuration
+database:
+  # PostgreSQL driver class
+  driverClass: org.postgresql.Driver
+
+  # PostgreSQL connection URL
+  url: jdbc:postgresql://localhost:5432/jvue21
+
+  # Database user credentials
+  user: postgres
+  # IMPORTANT: PostgreSQL with SCRAM authentication requires a non-empty password
+  # Set password via JVUE21_DB_PASSWORD environment variable (recommended)
+  # Or replace the empty string below with an actual password
+  # An empty password will cause the application to fail with a clear error message
+  password: ""
+
+# Logging configuration
+logging:
+  level: INFO
+  loggers:
+    org.hawksoft: DEBUG
+  appenders:
+    - type: console
+      threshold: ALL
+      timeZone: UTC
+      target: stdout
